@@ -1,6 +1,4 @@
-using Microsoft.VisualStudio.TestTools.UnitTesting;
-using CSDX.Shapes;
-using SharpDX;
+using System.Drawing;
 
 namespace CSDX.Tests.Shapes
 {
@@ -8,17 +6,14 @@ namespace CSDX.Tests.Shapes
     public class PointTests
     {
         [TestMethod]
-        public void Constructor_CreatesPoint()
-        {
-            var point = new Point(5, 15);
-            Assert.IsNotNull(point);
-        }
+        public void Draw_MarksOnlyTheAreaAroundThePoint() {
+            using var canvas = new OffscreenCanvas();
+            // A point is a radius 1 ellipse, so centering it on a pixel fully covers that pixel.
+            canvas.Draw(() => new CSDX.Shapes.Point(20.5f, 30.5f).Draw(Color.Blue));
 
-        [TestMethod]
-        public void Draw_DoesNotThrow()
-        {
-            var point = new Point(5, 15);
-            point.Draw(Color.Blue);
+            canvas.AssertPixel(20, 30, Color.Blue);
+            canvas.AssertPixel(23, 30, Color.White);
+            canvas.AssertPixel(20, 33, Color.White);
         }
     }
 }

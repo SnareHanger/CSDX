@@ -10,4 +10,7 @@
     <PackageReference Include="Vortice.DXGI" Version="3.8.2" />
     <PackageReference Include="Vortice.D3DCompiler" Version="3.8.2" />
   </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="CSDX.Tests" />
+  </ItemGroup>
 </Project>
