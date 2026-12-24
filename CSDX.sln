@@ -5,6 +5,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExampleSketch", "ExampleSke
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSDX", "CSDX\CSDX.csproj", "{1AE3D7C3-E230-4769-BADF-148330D0F3F4}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSDX.Tests", "Tests\CSDX.Tests\CSDX.Tests.csproj", "{0D1E44A1-DE55-44C0-AAFF-2B114D017889}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -19,8 +23,15 @@ Global
 		{1AE3D7C3-E230-4769-BADF-148330D0F3F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1AE3D7C3-E230-4769-BADF-148330D0F3F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1AE3D7C3-E230-4769-BADF-148330D0F3F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0D1E44A1-DE55-44C0-AAFF-2B114D017889}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0D1E44A1-DE55-44C0-AAFF-2B114D017889}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0D1E44A1-DE55-44C0-AAFF-2B114D017889}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0D1E44A1-DE55-44C0-AAFF-2B114D017889}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{0D1E44A1-DE55-44C0-AAFF-2B114D017889} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
 	EndGlobalSection
 EndGlobal
