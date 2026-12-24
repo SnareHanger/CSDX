@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- Lets these Windows-only projects restore and build on Linux, e.g. in GitHub's checks. -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+  </PropertyGroup>
+</Project>
